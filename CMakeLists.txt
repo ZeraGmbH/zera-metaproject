@@ -59,6 +59,10 @@ set(name vf-gui-translation)
 set(deps )
 add_sub_project_deps(${name} . "deps")
 
+set(name qtqrcodegenerator)
+set(deps )
+add_sub_project_deps(${name} . "deps")
+
 # with dependencies / others depend upon
 set(name vein-framework)
 set(deps zenux-core zera-scpi zera-json-helpers)
@@ -121,7 +125,7 @@ set(deps zera-scpi)
 add_sub_project_deps(${name} . "deps")
 
 set(name vf-declarative-gui)
-set(deps vf-gui-translation vein-framework vf-logger vf-qmllibs zera-json-helpers simple-parser zera-classes)
+set(deps vf-gui-translation vein-framework vf-logger vf-qmllibs zera-json-helpers simple-parser zera-classes qtqrcodegenerator)
 add_sub_project_deps(${name} . "deps")
 
 set(name zera-setup2)
