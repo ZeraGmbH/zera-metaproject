@@ -43,6 +43,10 @@ set(path extern)
 set(deps )
 add_sub_project_deps(${name} ${path} "deps")
 
+set(name qtwebglplugin)
+set(deps )
+add_sub_project_deps(${name} . "deps")
+
 set(name python-scripting-interface)
 set(deps )
 add_sub_project_deps(${name} . "deps")
@@ -125,7 +129,7 @@ set(deps zera-scpi)
 add_sub_project_deps(${name} . "deps")
 
 set(name vf-declarative-gui)
-set(deps vf-gui-translation vein-framework vf-logger vf-qmllibs zera-json-helpers simple-parser zera-classes qtqrcodegenerator)
+set(deps vf-gui-translation vein-framework vf-logger vf-qmllibs zera-json-helpers simple-parser zera-classes qtqrcodegenerator qtwebglplugin)
 add_sub_project_deps(${name} . "deps")
 
 set(name zera-setup2)
